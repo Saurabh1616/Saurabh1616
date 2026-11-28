@@ -1,7 +1,6 @@
 # Hi there, I'm Saurabh Rajpoot 👋
 
 <p align="left">
-  <img src="https://komarev.com/ghpvc/?username=saurabhrajpoot&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
   <img src="https://img.shields.io/badge/Focus-AI%20%26%20ML-blueviolet?style=flat" alt="Focus" />
   <img src="https://img.shields.io/badge/Status-Learning%20%26%20Building-success?style=flat" alt="Status" />
 </p>
