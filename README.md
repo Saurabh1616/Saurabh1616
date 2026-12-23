@@ -11,5 +11,3 @@
   <a href="https://www.instagram.com/oyeeee.saurabh/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
   <a href="mailto:sprsaurabh4444@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
-
-<a href="https://u8views.com/github/Saurabh1616"><img src="https://u8views.com/api/v1/github/profiles/226707810/views/day-week-month-total-count.svg"></a>
